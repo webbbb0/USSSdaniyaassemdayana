@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Недостатки советского образования (II пол. XX в.)</title>
+  <p>Советское образование часто называют «лучшим в мире» за сильную фундаментальную базу, но у этой системы была и обратная сторона. Чтобы объективно оценить эту эпоху, важно увидеть не только её успехи, но и скрытые системные проблемы</p>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ШАПКА -->
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <span>
+        <b>Дания Асем Даяна</b>
+        <small>Недостатки образовательной системы Казахстан</small>
+      </span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#arguments">Аргументы</a>
+      <a href="#questions">Вопросы</a>
+    </nav>
+
+    <div class="top-actions">
+      <a class="wiki-btn" href="https://ru.wikipedia.org/wiki/Образование_в_СССР" target="_blank" rel="noopener">Википедия ↗</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ПЕРВЫЙ ЭКРАН -->
+    <section class="hero">
+      <div>
+        <p class="section-kicker reveal-text">ИСТОРИЧЕСКИЕ ДЕБАТЫ · ВТОРАЯ ПОЛОВИНА XX ВЕКА</p>
+        <h1 class="reveal-text delay-1">Недостатки советского <br><em>образования</em></h1>
+       
+         
+        </p>
+        <div class="hero-buttons reveal-text delay-3">
+          <a class="primary-btn" href="#arguments">К карточкам фактов ↗</a>
+          <a class="text-btn" href="#questions">К вопросам ↓</a>
+        </div>
+      </div>
+
+    
+        <div class="hero-image-wrap">
+          <img id="heroImg" src="IMMGENHER\ватафак.jpg" alt="Учебный класс второй половины XX века">
+          <div class="image-stamp">
+            
+            <b>06</b>
+            <small>Факты</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАРТОЧКИ АРГУМЕНТОВ И ИСТОЧНИКОВ -->
+    <section class="gallery-section" id="arguments">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker reveal-text">01 / ДОКАЗАТЕЛЬНАЯ БАЗА</div>
+          <h2 class="reveal-text delay-1">Аргументы и <em>факты</em></h2>
+        </div>
+        <p class="reveal-text delay-2">
+          Нажмите на карточку, чтобы открыть фото в полном размере и прочитать исторический факт по Казахстану.
+        </p>
+      </div>
+
+      <div class="filter-row reveal-text">
+        <div class="filters" id="filterButtons">
+          <button class="filter active" data-filter="all">Все карточки (<span id="allCount">6</span>)</button>
+          <button class="filter" data-filter="language">Язык и школы</button>
+          <button class="filter" data-filter="ideology">Идеология</button>
+          <button class="filter" data-filter="inequality">Условия и аул</button>
+        </div>
+
+        <label class="search-box">
+          <span>Поиск:</span>
+          <input type="search" id="searchInput" placeholder="например, язык, учебники, смены...">
+        </label>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <!-- ВОПРОСЫ ДЛЯ КОМАНДЫ СОПЕРНИКОВ -->
+    <section class="questions-section" id="questions">
+      <div class="section-kicker reveal-text">02 / Вопрос Ответ</div>
+      <h2 class="reveal-text delay-1">Вопросы</h2>
+
+      <div class="qa-list">
+        <div class="qa-item reveal-text">
+          <b>1. О сохранении родного языка в Казахстане</b>
+          <p>Если система образования была одинаково доступной для всех, почему в городах Казахской ССР заметно сокращалась сеть школ с обучением на казахском языке и уменьшалось число часов родного языка?</p>
+        </div>
+
+        <div class="qa-item reveal-text delay-1">
+          <b>2. О свободе науки и истории</b>
+          <p>Как можно назвать образование полноценным, если темы, неудобные официальной идеологии, замалчивались или трактовались по единому шаблону без альтернативных точек зрения?</p>
+        </div>
+
+        <div class="qa-item reveal-text delay-2">
+          <b>3. О равенстве стартовых возможностей</b>
+          <p>Почему выпускник крупной городской школы и ученик отдалённого аула с нехваткой кабинетов и учителей оказывались в неравных условиях при поступлении в вузы?</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Спасибо за внимание
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО -->
+  <div class="modal" id="exhibitModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" title="Закрыть">×</button>
+
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="">
+      </div>
+
+      <div class="modal-copy">
+        <div class="modal-kicker" id="modalMeta">РАЗДЕЛ · №01</div>
+        <h3 id="modalTitle">Тезис</h3>
+
+        <div class="info-block">
+          <h4>Исторический факт (Казахстан, II пол. XX в.)</h4>
+          <p id="modalFact">Факт...</p>
+        </div>
+
+        <div class="modal-nav">
+          <div class="modal-nav-group">
+            <button class="modal-btn" id="prevExhibit">← Пред.</button>
+            <button class="modal-btn" id="nextExhibit">След. →</button>
+          </div>
+          <div class="modal-nav-group">
+            <button class="modal-btn" id="copyFact">Копировать факт</button>
+            <a class="modal-btn primary" href="https://ru.wikipedia.org/wiki/Образование_в_СССР" target="_blank" rel="noopener">Статья ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
